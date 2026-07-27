@@ -1,7 +1,7 @@
 {
   "$schema": "./schema/index.schema.json",
   "schemaVersion": 2,
-  "updatedAt": "2026-07-15T11:04:08Z",
+  "updatedAt": "2026-07-27T13:50:31Z",
   "mods": [
     {
       "id": "com.toskan4134.discord-rich-presence",
